@@ -3,7 +3,7 @@
   "minecraft": "26.2",
   "parts": ["payload.kh.001", "payload.kh.002"],
   "size": 39585656,
-  "sha256": "c976e9b7fc9e4dad636932f13cd051c73db609b235ccba08eb78c8b66526faa7",
+  "sha256": "ab565fe3af4c1dee0320fd1ece52b6898ae06a5babefb1e9a823deeb3d840384",
   "enc": "chacha20-hmac-sha256",
   "key_id": "1633e980"
 }
