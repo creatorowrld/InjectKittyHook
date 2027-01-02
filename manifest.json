@@ -2,8 +2,8 @@
   "version": "0.3.0",
   "minecraft": "26.2",
   "parts": ["payload.kh.001", "payload.kh.002", "payload.kh.003"],
-  "size": 40399001,
-  "sha256": "bb792acc2df8e5945ee2ca46331b6b4711fe7f5c0c0a32dfb330965d5e9f8cb0",
+  "size": 40458710,
+  "sha256": "5e293bcf41007d5412b3639339eae6eb158974f431090e592264ddbfcd56b34a",
   "enc": "chacha20-hmac-sha256",
   "key_id": "1633e980"
 }
